@@ -1,2 +1,2 @@
-# NotebookLM-
-Projeto prático para o desafio da DIO: um miniguia de estudos sobre Linux Ubuntu 26.04 estruturado com o auxílio da inteligência artificial do Google NotebookLM.
+https://notebooklm.google.com/notebook/09af0548-86f7-4e7a-a9da-f0d9bf6990ae
+
